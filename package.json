@@ -1,0 +1,15 @@
+{
+  "name": "demo-swap",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@demo-swap/app",
+    "start:contract": "npm run start --workspace=@demo-swap/contract",
+    "deploy:local": "npm run deploy:local --workspace=@demo-swap/contract",
+    "test": "npm run test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
+  }
+}

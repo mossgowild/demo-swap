@@ -1,0 +1,24 @@
+{
+  "name": "@demo-swap/contract",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "test:sol": "npx hardhat test solidity",
+    "test:node": "npx hardhat test nodejs",
+    "start": "npx hardhat node",
+    "deploy:local": "npx hardhat run scripts/deploy.ts --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@types/node": "^22.19.2",
+    "@uniswap/v2-core": "^1.0.1",
+    "@uniswap/v2-periphery": "^1.1.0-beta.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.17",
+    "typescript": "~5.8.0",
+    "viem": "^2.41.2"
+  }
+}
